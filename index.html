@@ -280,7 +280,7 @@
       align-items: stretch;
       min-height: 0;
     }
-    .g-split { grid-template-columns: 1.15fr 0.95fr; }
+    .g-split { grid-template-columns: 1.15fr 0.95fr; grid-template-rows: minmax(0, 1fr); }
     .g-portrait { grid-template-columns: 1.35fr 0.8fr; }
     .g-landscape { grid-template-columns: 0.95fr 1.3fr; }
     .g-equal { grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -798,26 +798,23 @@
             <div class="s-label"><span class="mi sm">work</span> 경력 사항 (Experience)</div>
             <div class="exp-row">
               <div>
-                <div class="exp-company">
-                  두잉창의코딩-청라
-                  <span class="tag status" style="margin-left:4px;">2026.10.31 퇴사</span>
-                </div>
+                <div class="exp-company">두잉창의코딩-청라 <span class="tag" style="margin-left:4px;">정규직</span></div>
                 <div class="exp-role">
-                  전임 강사 · 인하우스 시스템 개발 (정규직)<br>
+                  강사 · 인하우스 시스템 개발<br>
                   <span style="font-size: 11.5px; color: var(--ink-muted);">알고리즘 지도(NYPC·KOI) · 사내 자동화 도구 개발 · AWS 강의 외주</span>
                 </div>
               </div>
-              <div class="exp-period">2024.04 ~ 2026.10.31<br><span style="font-size:11px;color:var(--ink-faint);">약 2년 7개월</span></div>
+              <div class="exp-period">2025.01.02 ~ 2026.10.31<br><span style="font-size:11px;color:var(--ink-muted);">약 1년 10개월 · 건강보험 가입 기준</span></div>
             </div>
             <div class="exp-row">
               <div>
-                <div class="exp-company">씨큐브코딩 화성동탄 <span class="tag" style="margin-left:4px;">계약직</span></div>
+                <div class="exp-company">씨큐브코딩 화성동탄 <span class="tag" style="margin-left:4px;">프리랜서</span></div>
                 <div class="exp-role">
-                  코딩 강사<br>
+                  프리랜서 강사<br>
                   <span style="font-size: 11.5px; color: var(--ink-muted);">스크래치·아두이노·텍스트 코딩 지도 · 5개 커리큘럼 개설 및 운영</span>
                 </div>
               </div>
-              <div class="exp-period">2021.12 ~ 2022.11<br><span style="font-size:11px;color:var(--ink-faint);">약 1년</span></div>
+              <div class="exp-period">2021.12.06 ~ 2022.11.30<br><span style="font-size:11px;color:var(--ink-faint);">약 1년</span></div>
             </div>
           </div>
 
@@ -848,16 +845,16 @@
               <a href="https://github.com/sleepyhood" target="_blank" class="repo-link">
                 <svg class="gh-icon" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>github.com/sleepyhood</a>
               <a href="mailto:oseungwon67@gmail.com" class="repo-link"><span class="mi sm">mail</span>oseungwon67@gmail.com</a>
-              <a href="https://solved.ac/sleepyhood" target="_blank" class="repo-link"><span class="mi sm">emoji_events</span>solved.ac/sleepyhood</a>
+              <a href="https://solved.ac/u/sleepyhood" target="_blank" class="repo-link"><span class="mi sm">emoji_events</span>solved.ac/sleepyhood</a>
               <a href="https://medium.com/@smartosw" target="_blank" class="repo-link"><span class="mi sm">article</span>medium.com/@smartosw</a>
             </div>
           </div>
         </div>
 
-        <!-- Right: photo + skills + badge -->
-        <div style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; gap: 12px;">
+        <!-- Right: photo + skills + algorithm -->
+        <div style="display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height:0; gap: 10px;">
           <div style="display:flex; justify-content:center;">
-            <div class="profile-photo">
+            <div class="profile-photo" style="width:144px; height:144px;">
               <img id="profile-photo-image" src="images/오승원.jpg" data-original-src="images/오승원.jpg" data-optimized-src="images/오승원_pdf.jpg" alt="오승원 프로필 사진">
             </div>
           </div>
@@ -865,16 +862,32 @@
           <div class="card" style="padding: 12px 14px;">
             <div class="s-label" style="margin-bottom: 4px;"><span class="mi sm">build</span> Core Tech Stack</div>
             <div class="s-body" style="font-size:12.5px; line-height:1.7;">
-              <div><b>Languages:</b> C++, Python, C#, JavaScript, C</div>
-              <div><b>Backend &amp; Auto:</b> Flask, FastAPI, Google Apps Script, Docker</div>
-              <div><b>Data &amp; Media:</b> OpenCV, WebRTC, MySQL, SQLite, Pandas</div>
-              <div><b>Cloud:</b> AWS (EC2, S3, RDS, IAM, VPC)</div>
+              <div><b>Languages:</b> Python, C++, C#, C, JavaScript, R</div>
+              <div><b>Backend &amp; Auto:</b> Flask, FastAPI, Google Apps Script, Gemini API</div>
+              <div><b>Data &amp; Media:</b> MySQL, SQLite, Pandas, OpenCV, WebRTC</div>
+              <div><b>R Data:</b> caret, ranger, tidyverse</div>
+              <div><b>Cloud &amp; Tools:</b> AWS (EC2, S3, RDS, IAM, VPC), Docker</div>
             </div>
           </div>
 
-          <div style="text-align:center;">
-            <img src="http://mazassumnida.wtf/api/v2/generate_badge?boj=sleepyhood" alt="Solved.ac" style="max-height:80px; border-radius:6px; border:1px solid var(--border);">
-            <div style="font-size:11px; color:var(--ink-faint); margin-top:3px;">Solved.ac 알고리즘 트레이닝 실시간 인증</div>
+          <div class="card" style="padding: 12px 14px;">
+            <div class="s-label" style="margin-bottom: 4px;"><span class="mi sm">emoji_events</span> Algorithm &amp; Problem Solving</div>
+            <div style="display:grid; grid-template-columns:1fr 1.3fr; align-items:start; gap:12px;">
+              <div style="min-width:0;">
+                <div style="font-size:12px; font-weight:700; margin-bottom:5px;">solved.ac</div>
+                <a href="https://solved.ac/u/sleepyhood" target="_blank" rel="noopener noreferrer" style="display:block;" aria-label="sleepyhood solved.ac 프로필 확인">
+                  <img src="https://mazassumnida.wtf/api/v2/generate_badge?handle=sleepyhood" alt="sleepyhood solved.ac 티어와 문제 풀이 현황 배지" style="display:block; width:100%; height:95px; object-fit:contain; object-position:left center; border-radius:6px;">
+                </a>
+                <a href="https://solved.ac/u/sleepyhood" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:5px; font-size:10.5px; color:var(--ink-muted); text-decoration:none;">프로필 확인 ↗</a>
+              </div>
+              <div style="min-width:0; border-left:1px solid var(--border); padding-left:12px;">
+                <div style="font-size:12px; font-weight:700; margin-bottom:5px;">Programmers</div>
+                <a href="https://github.com/sleepyhood/Algorithm_Python" target="_blank" rel="noopener noreferrer" style="display:block;" aria-label="프로그래머스 문제 풀이 저장소 확인">
+                  <img src="https://raw.githubusercontent.com/sleepyhood/Programmers_Badge_Generator/main/result/result.svg" alt="프로그래머스 레벨, 점수, 해결 문제 수와 랭킹 배지" style="display:block; width:100%; height:95px; object-fit:contain; object-position:left center;">
+                </a>
+                <a href="https://github.com/sleepyhood/Algorithm_Python" target="_blank" rel="noopener noreferrer" style="display:inline-block; margin-top:5px; font-size:10.5px; color:var(--ink-muted); text-decoration:none;">풀이 저장소 확인 ↗</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1351,7 +1364,7 @@
             </div>
             <div class="s-body" style="font-size:12.8px; line-height:1.7;">
               <div><b>Solved.ac:</b> C++ STL 재할당 비용, 캐시 지역성, 시간·공간 복잡도 실전 트레이닝</div>
-              <div><b>정보올림피아드 전임 지도:</b> KOI 및 NYPC 1라운드 기출 분석 · 교안 집필 · 학생 전담 지도</div>
+              <div><b>정보올림피아드 지도:</b> KOI 및 NYPC 1라운드 기출 분석 · 교안 집필 · 학생 전담 지도</div>
             </div>
           </div>
         </div>
@@ -1476,17 +1489,22 @@
                 <li><b>4단계 로드맵:</b> 기초 인프라(IAM·EC2·S3) ➔ 서버리스/CDN ➔ ML 서빙(FastAPI) ➔ 컨테이너 배포</li>
               </ul>
             </div>
+            <div style="margin-top:7px; padding-top:6px; border-top:1px solid var(--border); font-size:11.5px; line-height:1.5; color:var(--ink-secondary);">
+              <b>NYPC 교안 집필:</b> 1라운드 기출 분석 및 알고리즘 접근법 해설 · 2025
+              <a href="https://github.com/sleepyhood/250809_NYPC_1Round" target="_blank" class="repo-link">교안 보기</a>
+            </div>
           </div>
 
-          <!-- NYPC -->
+          <!-- Campus Activity & Award -->
           <div class="card" style="background:var(--surface);">
-            <div class="card-title" style="justify-content:space-between;">
-              <span style="display:flex; align-items:center; gap:5px;"><span class="mi sm">menu_book</span>NYPC 1라운드 교안</span>
-              <a href="https://github.com/sleepyhood/250809_NYPC_1Round" target="_blank" class="repo-link">GitHub 교안</a>
+            <div class="card-title">
+              <span class="mi sm">emoji_events</span>교내 활동 및 수상
             </div>
-            <div style="font-size:12px; color:var(--ink-muted); margin-bottom:5px;">두잉창의코딩-청라 · 2025</div>
-            <div class="s-body" style="font-size:12.8px;">
-              넥슨 청소년 프로그래밍 챌린지(NYPC) 1라운드 기출 문제를 분석하고 알고리즘 접근법 해설서를 직접 집필. 자원 제약 환경에서의 코드 최적화 감각을 학생에게 직접 전수
+            <div style="font-size:11.5px; color:var(--ink-muted); margin-bottom:5px;">고려대학교 세종캠퍼스 · 창업동아리 · 2019.03 ~ 2019.06</div>
+            <div class="s-body" style="font-size:12.3px; line-height:1.6;">
+              유튜버 지원 플랫폼 아이디어 구상 및 기획<br>
+              <b>2019 제2회 세종유니온창업캠프 · 우수상</b><br>
+              <span style="font-size:11.5px; color:var(--ink-muted);">개최: 세종창조경제혁신센터</span>
             </div>
           </div>
         </div>
@@ -1498,56 +1516,48 @@
               <span class="mi sm">verified</span>공인 자격 및 학습 (Credentials &amp; Learning)
             </div>
             <div style="margin-top:4px;">
+              <div style="font-size:11px;font-weight:800;color:var(--accent-text);letter-spacing:.03em;margin:7px 0 3px;padding:4px 8px;background:var(--accent-subtle);border-radius:4px;">자격 · CERTIFICATIONS</div>
               <div class="cert-row" style="align-items:flex-start;">
                 <div class="cert-name" style="flex:1;">
                   Microsoft Office Specialist (MOS) - <span class="tag highlight" style="margin-left:4px;">Associate</span><br>
                   <span style="display:block;margin-top:2px;font-size:11px;font-weight:500;color:var(--ink-muted);">Word · 2026.05.28 &nbsp;|&nbsp; Excel · 2026.05.26 &nbsp;|&nbsp; PowerPoint · 2026.05.29</span>
                 </div>
-                <div class="cert-date">Certiport · 2026.05.29</div>
+                <div class="cert-date">Associate · 2026.05.29</div>
               </div>
               <div class="cert-row">
-                <div class="cert-name">
-                  정보처리기사
-                  <span class="tag highlight" style="margin-left:4px;">실기 결과 대기</span>
-                </div>
-                <div class="cert-date">필기 합격 · 2026.10.25 응시</div>
+                <div class="cert-name">정보처리기사</div>
+                <div class="cert-date">한국산업인력공단 · 2026년 정기 기사 제3회 · 2026-12-18</div>
               </div>
               <div class="cert-row">
                 <div class="cert-name">SQL 개발자 (SQLD)</div>
-                <div class="cert-date">한국데이터산업진흥원 · 제51회 · 2023-12-15</div>
+                <div class="cert-date">한국데이터산업진흥원 · 제51회 · 2023.12.15</div>
               </div>
               <div class="cert-row">
                 <div class="cert-name">데이터분석 준전문가 (ADsP)</div>
-                <div class="cert-date">한국데이터산업진흥원 · 제39회 · 2023-11-17</div>
+                <div class="cert-date">한국데이터산업진흥원 · 제39회 · 2023.11.17</div>
               </div>
               <div class="cert-row">
                 <div class="cert-name">COS PRO (C++) 2급</div>
-                <div class="cert-date">YBMIT · 2022-03-18</div>
+                <div class="cert-date">YBMIT · 2022.03.18</div>
               </div>
+              <div style="font-size:11px;font-weight:800;color:var(--green-accent);letter-spacing:.03em;margin:12px 0 3px;padding:4px 8px;background:var(--green-bg);border-radius:4px;">교육 · 학습 · LEARNING</div>
               <div class="cert-row" style="align-items:flex-start;">
-                <div class="cert-name" style="display:flex;align-items:flex-start;gap:5px;">
-                  <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" style="color:#4285f4;margin:1px 0 0;flex-shrink:0;fill:currentColor;"><path d="M19.35 10.04A7.49 7.49 0 0 0 5.67 8.05 6 6 0 0 0 6 20h13a5 5 0 0 0 .35-9.96zM10.6 16.6 7.4 13.4l1.41-1.41 1.79 1.79 4.59-4.59 1.41 1.41-6 6z"/></svg>
+                <div class="cert-name">
                   <span>Google Cloud Study Jam 2026 상반기 (H1)
-                    <span style="display:block;margin-top:2px;font-size:11px;font-weight:500;color:var(--ink-muted);">수료 폼 제출 · Google Skills 공개 프로필</span>
+                    <span style="display:block;margin-top:2px;font-size:11px;font-weight:500;color:var(--ink-muted);">2026.04.01 ~ 2026.06.01 · 수료 폼 제출 · Google Skills 공개 프로필</span>
                   </span>
                 </div>
-                <a href="https://www.skills.google/public_profiles/cec65a9d-c33b-4b56-82d2-4a9476ac7dfb" target="_blank" rel="noopener noreferrer" class="repo-link">배지 보기</a>
+                <a href="https://www.skills.google/public_profiles/cec65a9d-c33b-4b56-82d2-4a9476ac7dfb" target="_blank" rel="noopener noreferrer" class="repo-link"><svg aria-hidden="true" viewBox="0 0 24 24" width="14" height="14" style="color:#4285f4;flex-shrink:0;fill:currentColor;"><path d="M19.35 10.04A7.49 7.49 0 0 0 5.67 8.05 6 6 0 0 0 6 20h13a5 5 0 0 0 .35-9.96zM10.6 16.6 7.4 13.4l1.41-1.41 1.79 1.79 4.59-4.59 1.41 1.41-6 6z"/></svg>배지 보기</a>
               </div>
+              <!-- 어학 성적 취득 시 아래 템플릿을 복사해 채운 뒤 주석을 해제하세요.
+              <div class="cert-row">
+                <div class="cert-name">TOEIC · 점수</div>
+                <div class="cert-date">응시일 · YYYY.MM.DD</div>
+              </div>
+              -->
             </div>
           </div>
 
-          <!-- Tech Stack Summary -->
-          <div class="card" style="background:var(--surface);">
-            <div class="card-title">
-              <span class="mi sm">layers</span>종합 기술 스택 맵
-            </div>
-            <div style="font-size:12.3px; line-height:1.75; color:var(--ink-secondary);">
-              <div><b>Languages:</b> C++, Python, C#, JavaScript, C</div>
-              <div><b>Backend &amp; Auto:</b> GAS, Flask, FastAPI, Docker, Gemini API</div>
-              <div><b>Data &amp; Media:</b> MySQL, SQLite, Pandas, OpenCV, WebRTC, scikit-learn</div>
-              <div><b>Cloud &amp; DevOps:</b> AWS (EC2/S3/RDS/IAM/VPC), Git, Linux</div>
-            </div>
-          </div>
         </div>
       </div>
 
